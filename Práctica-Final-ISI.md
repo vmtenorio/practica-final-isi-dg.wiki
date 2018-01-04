@@ -4,7 +4,9 @@
 ## Primer día: 
 ### Establecemos requisitos que podemos encontrar en: 
 [Ir a requisitos.txt](https://github.com/vmtenorio/practica-final-isi-dg/blob/master/requisitos.txt)
+***
 [URL Travis](https://travis-ci.org/vmtenorio/practica-final-isi-dg)
+***
 [URL Heroku](https://practica-final-isi-dg.herokuapp.com/hello)
 ***
 ## Segundo día: 
