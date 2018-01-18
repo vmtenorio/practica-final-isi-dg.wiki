@@ -25,3 +25,16 @@
 [Modificación de graph para tener un grafo](https://github.com/vmtenorio/practica-final-isi-dg/tree/master/src)
 * Respecto al tiempo que se mantienen los ficheros en Heroku que es limitado nos planeamos la opción de usar PostgreSQL y preguntamos al profesor sobre ello.
 * Inicio de la wiki con el historial de la práctica, realizado por Cayetana. 
+
+## Cuarto día:
+### Organización de la práctica.
+* Desarrollo del formulario para el usuario, realizado por David.
+* Inicio de los test sobre el código aportado aportado por el profesor, realizado por Víctor y Cayetana.
+* Comenzamos a usar PostgreSQL documentándonos sobre ello a partir de la contestación del profesor al correo, realizado por Rodrigo.
+
+## Quinto día:
+* Todos nos documentamos sobre PostgreSQL.
+### Dudas de la práctica(tutoría).
+* ¿A qué más hay que hacer test?
+* Dudas finales sobre el formulario.
+* Ver los distintos fallos obtenidos incluyendo PostgreSQL.
