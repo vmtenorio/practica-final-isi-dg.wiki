@@ -40,12 +40,12 @@
 * Ver los distintos fallos obtenidos incluyendo PostgreSQL.
 
 ### Lista tareas tras tutoría
-* Test
+##### Test
 - Métodos insert en base de datos
 - serveHtml
 - Queries
 - Grafos de un par de métodos de Queries
-* Resto práctica
-** Actualizar queries (poner que busque en la base de datos antes del grafo)
-** Hacer query distancia entre actores, películas por año, actores por nombre y apellido...
-** Cambiar main para servir páginas
+##### Resto práctica
+- Actualizar queries (poner que busque en la base de datos antes del grafo)
+- Hacer query distancia entre actores, películas por año, actores por nombre y apellido...
+- Cambiar main para servir páginas
