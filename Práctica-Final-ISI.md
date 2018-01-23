@@ -7,7 +7,7 @@
 ***
 [URL Travis](https://travis-ci.org/vmtenorio/practica-final-isi-dg)
 ***
-[URL Heroku](https://practica-final-isi-dg.herokuapp.com/upload_films)
+[URL Heroku](https://practica-final-isi-dg.herokuapp.com/)
 ***
 ## Segundo día: 
 ### Lectura de información aportada por el profesor para la realización de esta.
