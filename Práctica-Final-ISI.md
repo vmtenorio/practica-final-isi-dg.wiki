@@ -49,3 +49,20 @@
 - Actualizar queries (poner que busque en la base de datos antes del grafo)
 - Hacer query distancia entre actores, películas por año, actores por nombre y apellido...
 - Cambiar main para servir páginas
+
+## Sexto día:
+### Organización de la práctica.
+* Métodos insert en base de datos realizados por Víctor.
+* serveHtml realizado por David.
+* Actualización de las queries realizadas por Víctor.
+* Database realizado por Víctor.
+* Test Database realizados por Rodrigo.
+* Test Queries realizados por Cayetana.
+
+## Séptimo día:
+### Organización de la práctica.
+* Cambiar main para servir páginas y corrección de bugs realizado por David y Víctor.
+* Grafos de Queries , PathFinder y Parser realizado por Rodrigo y Cayetana.
+* Grafos de Database realizado por David y Víctor.
+* Test de caminos principales de los grafos de queries, pathFinder y parser realizados por Rodrigo y Cayetana.
+* Test de caminos principales de los grafos de database realizado por David y Víctor.
