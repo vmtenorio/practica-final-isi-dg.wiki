@@ -66,3 +66,9 @@
 * Grafos de Database realizado por David y Víctor.
 * Test de caminos principales de los grafos de queries, pathFinder y parser realizados por Rodrigo y Cayetana.
 * Test de caminos principales de los grafos de database realizado por David y Víctor.
+
+## Octavo día:
+### Organización de la práctica todos juntos antes de la defensa.
+* Revisión de todos los ficheros.
+* Actualización de la wiki con todos los argumentos de las decisiones tomadas en el desarrollo de la práctica.
+* Revisión de la carga del fichero en el grafo.
