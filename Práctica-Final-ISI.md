@@ -70,5 +70,6 @@
 ## Octavo día:
 ### Organización de la práctica todos juntos antes de la defensa.
 * Revisión de todos los ficheros.
+* Fichero con número de películas aceptado por Heroku.
 * Actualización de la wiki con todos los argumentos de las decisiones tomadas en el desarrollo de la práctica.
 * Revisión de la carga del fichero en el grafo.
