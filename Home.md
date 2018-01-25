@@ -20,7 +20,7 @@
 * Inicio de un primer formulario básico para el usuario, realizado por David. Contará con las siguientes opciones:
 1. Película.
 2. Actor.
-3. Dos actores para el sato entre estos.
+3. Dos actores para el salto entre estos.
 * Al tardar tanto la base de datos por el momento hemos decidido hacerlo en un grafo, realizado por Rodrigo y Víctor.
 [Modificación de graph para tener un grafo](https://github.com/vmtenorio/practica-final-isi-dg/tree/master/src)
 * Respecto al tiempo que se mantienen los ficheros en Heroku que es limitado nos planteamos la opción de usar PostgreSQL y preguntamos al profesor sobre ello.
