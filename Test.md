@@ -19,3 +19,4 @@ En este caso tenemos los distintos test de los caminos principales. No son mucho
 Comprobado mediante las herramientas de eclipse que todo está cubierto. En este caso hemos implementado test utilizando la herramienta mockito, para no tener que leer un fichero que exista al probar el método readInsert, o para lanzar una excepción de BufferedReader.
 
 ## Database
+Tenemos varios caminos principales dependiendo de qué método sea. También hay algún otro test para comprobar entradas límite y para hacer la cobertura completa. Hay que decir que no están contemplados los caminos que llevan al catch de SQLException, pues no nos podía salir a no ser que la conexión fuese null o algo por el estilo, con lo que nos saltaba antes la excepción (en el mismo test ya saltaba, sin llamar a los métodos de la clase Database).
