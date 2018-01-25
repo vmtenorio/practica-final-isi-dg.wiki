@@ -16,6 +16,6 @@ En este caso obtenemos 3 caminos principales realizables para los distintos mét
 En este caso tenemos los distintos test de los caminos principales. No son muchos, pues son métodos cortos. Asimismo, hemos comprobado con algún test más que salte una excepción cuando uno de los argumentos es null.
 
 ## ServeHTML
-Comprobado mediante las herramientas de eclipse que todo está cubierto.
+Comprobado mediante las herramientas de eclipse que todo está cubierto. En este caso hemos implementado test utilizando la herramienta mockito, para no tener que leer un fichero que exista al probar el método readInsert, o para lanzar una excepción de BufferedReader.
 
 ## Database
