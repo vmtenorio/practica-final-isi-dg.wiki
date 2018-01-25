@@ -13,9 +13,9 @@ Llama a readInsert con el fichero a devolver y devuelve un String con el resulta
 ## imageToBytes
 Para servir una imagen.
 
+## parseIterable
+Pasa de un iterable de strings a una lista html.
+
 # Métodos de main
 ## Métodos serve
 Sirven cada una de las páginas de la práctica, realizando las queries oportunas en cada caso. Es necesario que estén en main para poder utilizar como argumentos los objetos request (para obtener la información de los formularios) y response (para especificar el tipo de respuesta) de spark.
-
-## parseIterable
-Pasa de un iterable de strings a una lista html.
