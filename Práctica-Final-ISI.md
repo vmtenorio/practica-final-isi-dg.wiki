@@ -23,7 +23,7 @@
 3. Dos actores para el sato entre estos.
 * Al tardar tanto la base de datos por el momento hemos decidido hacerlo en un grafo, realizado por Rodrigo y Víctor.
 [Modificación de graph para tener un grafo](https://github.com/vmtenorio/practica-final-isi-dg/tree/master/src)
-* Respecto al tiempo que se mantienen los ficheros en Heroku que es limitado nos planeamos la opción de usar PostgreSQL y preguntamos al profesor sobre ello.
+* Respecto al tiempo que se mantienen los ficheros en Heroku que es limitado nos planteamos la opción de usar PostgreSQL y preguntamos al profesor sobre ello.
 * Inicio de la wiki con el historial de la práctica, realizado por Cayetana. 
 
 ## Cuarto día:
